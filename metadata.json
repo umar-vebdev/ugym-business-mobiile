@@ -1,0 +1,6 @@
+{
+  "name": "uGym Business",
+  "description": "Управление фитнес-залом: ресепшн, QR-чекин, CRM, касса, расписание и аналитика.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
